@@ -1,6 +1,17 @@
 ﻿// See https://aka.ms/new-console-template for more information
 Console.WriteLine("Hello, World!");
 
+MyCancellationTokenSource cts = new MyCancellationTokenSource();
+
+await MyFoo(cts.Token);
+cts.Cancel(); // Only Source can Request cancellation
+
+static Task MyFoo(MyCancellationToken myCancellation)
+{
+    // Simulate some work
+    return Task.Delay(5000);
+}
+
 static async Task CopyAsync(Stream source, Stream destination, CancellationToken cancellationToken)
 {
     byte[] buffer = new byte[81920]; // 80 KB buffer
@@ -60,8 +71,16 @@ struct MyCancellationToken
 class MyCancellationTokenSource
 {
     private volatile bool _isCancellationRequested;
+    private MyCancellationToken _token;
 
     private List<Action> _callbacks = new List<Action>();
+
+    public MyCancellationTokenSource()
+    {
+        _token = new MyCancellationToken(this);
+    }
+
+    public MyCancellationToken Token => _token;
 
     public void Cancel()
     {
