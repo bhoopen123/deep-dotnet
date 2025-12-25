@@ -1,9 +1,13 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.14.36811.4 d17.14
+VisualStudioVersion = 17.14.36811.4
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "async-await", "async-await\async-await.csproj", "{6B5606A4-9DC5-42F0-A2BD-C72AC27A2B19}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "array-pool", "array-pool\array-pool.csproj", "{54A4C7BB-F835-4D56-8D31-4B79E8ED987B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "cancellation-token", "cancellation-token\cancellation-token.csproj", "{E45F6853-EA25-4FE5-AA08-DE86EA1B9536}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -15,6 +19,14 @@ Global
 		{6B5606A4-9DC5-42F0-A2BD-C72AC27A2B19}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{6B5606A4-9DC5-42F0-A2BD-C72AC27A2B19}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{6B5606A4-9DC5-42F0-A2BD-C72AC27A2B19}.Release|Any CPU.Build.0 = Release|Any CPU
+		{54A4C7BB-F835-4D56-8D31-4B79E8ED987B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{54A4C7BB-F835-4D56-8D31-4B79E8ED987B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{54A4C7BB-F835-4D56-8D31-4B79E8ED987B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{54A4C7BB-F835-4D56-8D31-4B79E8ED987B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E45F6853-EA25-4FE5-AA08-DE86EA1B9536}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E45F6853-EA25-4FE5-AA08-DE86EA1B9536}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E45F6853-EA25-4FE5-AA08-DE86EA1B9536}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E45F6853-EA25-4FE5-AA08-DE86EA1B9536}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
